@@ -14,5 +14,3 @@ For an independent digital media business, I directed work connecting asset proc
 I'm open to systems integration, AI implementation, solutions consulting and technical product operations roles.
 
 **Contact:** [mattdotschulman@gmail.com](mailto:mattdotschulman@gmail.com)
-
-<!-- Add a link to the verified public portfolio URL only after the destination is approved and the repository exists. -->
